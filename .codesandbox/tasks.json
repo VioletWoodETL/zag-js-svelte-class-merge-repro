@@ -2,8 +2,8 @@
   // These tasks will run in order when initializing your CodeSandbox project.
   "setupTasks": [
     {
-      "command": "pnpm install",
-      "name": "Installing Dependencies"
+      "name": "Installing Dependencies",
+      "command": "pnpm install"
     }
   ],
 
@@ -12,32 +12,30 @@
     "dev": {
       "name": "dev",
       "command": "pnpm dev",
-      "runAtStart": true
+      "runAtStart": true,
+      "preview": {
+        "port": 5173
+      }
     },
     "build": {
       "name": "build",
-      "command": "pnpm build",
-      "runAtStart": false
+      "command": "pnpm build"
     },
     "preview": {
       "name": "preview",
-      "command": "pnpm preview",
-      "runAtStart": false
+      "command": "pnpm preview"
     },
     "prepare": {
       "name": "prepare",
-      "command": "pnpm prepare",
-      "runAtStart": false
+      "command": "pnpm prepare"
     },
     "check": {
       "name": "check",
-      "command": "pnpm check",
-      "runAtStart": false
+      "command": "pnpm check"
     },
     "check:watch": {
       "name": "check:watch",
-      "command": "pnpm check:watch",
-      "runAtStart": false
+      "command": "pnpm check:watch"
     }
   }
 }
