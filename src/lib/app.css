@@ -1,0 +1,9 @@
+.blue-border {
+  border-color: blue;
+}
+
+.round {
+  border-width: 4px;
+  border-radius: 50px;
+  border-style: solid;
+}
